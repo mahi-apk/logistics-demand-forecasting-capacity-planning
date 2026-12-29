@@ -1,0 +1,24 @@
+{
+    "selected_model": "Linear Regression",
+    "training_observations": 32,
+    "validation_observations": 9,
+    "test_observations": 9,
+    "validation_wape": 21.038853426529766,
+    "baseline_validation_wape": 23.254349512844147,
+    "relative_wape_improvement_pct": 9.527233110049755,
+    "test_metrics": {
+        "MAE": 74.557094882414,
+        "RMSE": 85.64066240792462,
+        "WAPE": 27.769959150518602,
+        "Bias": 50.73004637827013
+    },
+    "assumed_daily_capacity": 300,
+    "assumed_available_workers": 15,
+    "assumed_worker_productivity": 20,
+    "predicted_over_capacity_days": 6,
+    "actual_over_capacity_days": 4,
+    "missed_overloads": 2,
+    "false_overload_alerts": 4,
+    "peak_workers_required": 20,
+    "peak_scenario_workers": 26
+}

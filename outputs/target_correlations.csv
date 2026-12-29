@@ -1,0 +1,13 @@
+,Target (Total orders)
+"Week of the month (first week, second, third, fourth or fifth week",0.2117091714855449
+Day of the week (Monday to Friday),-0.4352864850879024
+Non-urgent order,0.9345178257871384
+Urgent order,0.7297847445238743
+Order type A,0.5597350498221508
+Order type B,0.9006728686303138
+Order type C,0.804983789640386
+Fiscal sector orders,-0.052116090903171666
+Orders from the traffic controller sector,0.24471159414833252
+Banking orders (1),0.6303650360269011
+Banking orders (2),0.7984470159908528
+Banking orders (3),0.10090062944683864
